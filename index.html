@@ -15,6 +15,9 @@
 @font-face{font-family:"ONE";src:url(fonts/one-b.woff2) format("woff2");font-weight:700;font-display:swap}
 :root{color-scheme:light dark;--orange:#f08a00;--orange-deep:#e8520f;--yellow:#f8c000;--ink:#3a3532;--muted:#857d77;--paper:#ffffff;--tint:#fff5e3;--line:#ece5dc;
 --display:"Gmarket","ONE","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--body:"ONE","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+/* 다크 모드에서도 같은 색을 쓴다고 명시: 브라우저의 강제 다크(색 반전)를 막기 위한 블록 */
+@media (prefers-color-scheme:dark){:root{color-scheme:light dark;--orange:#f08a00;--orange-deep:#e8520f;--yellow:#f8c000;--ink:#3a3532;--muted:#857d77;--paper:#ffffff;--tint:#fff5e3;--line:#ece5dc}
+html,body{background:#ffffff;color:#3a3532}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-weight:400;line-height:1.6;word-break:keep-all;overflow-x:hidden}
@@ -220,7 +223,7 @@ footer b{display:block;font-family:var(--display);color:var(--ink);font-size:15p
     <h2 class="rv">참여 기관</h2>
     <p class="lede rv">누르면 각 기관 홈페이지가 열립니다.</p>
     <div class="orgs">
-      <a class="orgc rv" href="https://www.dongguk.edu/"><span class="lg"><img src="img/logo-dongguk-kr.png" alt=""></span><span><b>동국대학교</b><small>www.dongguk.edu</small></span><span class="go" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></span></a>
+      <a class="orgc rv" href="https://ailab.dongguk.edu/"><span class="lg"><img src="img/logo-dongguk-kr.png" alt=""></span><span><b>동국대학교 AI Lab</b><small>ailab.dongguk.edu</small></span><span class="go" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></span></a>
       <a class="orgc rv" href="https://www.suresofttech.com/"><span class="lg"><img src="img/logo-suresoft.png" alt=""></span><span><b>㈜슈어소프트테크</b><small>www.suresofttech.com</small></span><span class="go" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></span></a>
       <a class="orgc rv" href="http://www.clayworks.co.kr/"><span class="lg"><img src="img/logo-clayworks.png" alt=""></span><span><b>㈜클레이웍스</b><small>www.clayworks.co.kr</small></span><span class="go" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></span></a>
       <a class="orgc rv" href="https://www.lgresearch.ai/"><span class="lg"><img src="img/logo-lgair.png" alt=""></span><span><b>LG AI Research</b><small>www.lgresearch.ai</small></span><span class="go" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></span></a>
